@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "img": "https://plus.unsplash.com/premium_photo-1694141253763-209b4c8f8ace?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=869",
+    "foodName": "Chicken Biryani",
+    "title": "Spicy Hyderabadi Style",
+    "subTitle": "Aromatic basmati rice with tender chicken",
+    "category": "lunch"
+  },
+  {
+    "id": 2,
+    "img": "https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg",
+    "foodName": "Grilled Burger",
+    "title": "Cheesy Double Patty",
+    "subTitle": "Juicy grilled beef with melted cheddar",
+    "category": "dinner"
+  },
+  {
+    "id": 3,
+    "img": "https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg",
+    "foodName": "Margherita Pizza",
+    "title": "Classic Italian Delight",
+    "subTitle": "Tomato sauce, mozzarella, and basil",
+    "category": "dinner"
+  },
+  {
+    "id": 4,
+    "img":"https://images.unsplash.com/photo-1734770931927-6410f9a64832?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774",
+    "foodName": "Veggie Wrap",
+    "title": "Fresh & Healthy",
+    "subTitle": "Stuffed with crunchy veggies and mayo",
+    "category": "lunch"
+  },
+  {
+    "id": 5,
+    "img": "https://www.pexels.com/photo/cooked-food-in-stainless-steel-plate-2641886/",
+    "foodName": "Tandoori Chicken",
+    "title": "Smoky Clay Oven Flavor",
+    "subTitle": "Marinated with yogurt and Indian spices",
+    "category": "dinner"
+  },
+  {
+    "id": 6,
+    "img": "https://images.pexels.com/photos/410648/pexels-photo-410648.jpeg",
+    "foodName": "Pancake Stack",
+    "title": "Fluffy Breakfast Special",
+    "subTitle": "Served with honey and fresh berries",
+    "category": "breakfast"
+  },
+  {
+    "id": 7,
+    "img": "https://images.pexels.com/photos/1435893/pexels-photo-1435893.jpeg",
+    "foodName": "Caesar Salad",
+    "title": "Crispy & Light",
+    "subTitle": "Fresh lettuce with creamy dressing",
+    "category": "lunch"
+  },
+  {
+    "id": 8,
+    "img": "https://images.pexels.com/photos/1352296/pexels-photo-1352296.jpeg",
+    "foodName": "Chocolate Brownie",
+    "title": "Soft & Gooey",
+    "subTitle": "Served warm with vanilla ice cream",
+    "category": "dessert"
+  },
+  {
+    "id": 9,
+    "img": "https://images.pexels.com/photos/1352296/pexels-photo-1352296.jpeg",
+    "foodName": "Strawberry Smoothie",
+    "title": "Sweet & Refreshing",
+    "subTitle": "Blended with yogurt and fresh strawberries",
+    "category": "drinks"
+  },
+  {
+    "id": 10,
+    "img": "https://images.pexels.com/photos/1352296/pexels-photo-1352296.jpeg",
+    "foodName": "Fish Curry",
+    "title": "Traditional South Asian Style",
+    "subTitle": "Cooked in coconut and rich spices",
+    "category": "lunch"
+  }
+
+]
